@@ -1,0 +1,6 @@
+@Mentorship_HostAddress = http://localhost:5062
+
+GET {{Mentorship_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
